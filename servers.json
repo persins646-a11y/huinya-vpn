@@ -1,0 +1,19 @@
+
+{
+  "project": "Хуйня VPN",
+  "version": "1.0.0",
+  "client": "Happ",
+  "protocol": "VLESS",
+  "servers": [
+    {"country": "Германия", "code": "DE", "config": ""},
+    {"country": "Нидерланды", "code": "NL", "config": ""},
+    {"country": "Финляндия", "code": "FI", "config": ""},
+    {"country": "Франция", "code": "FR", "config": ""},
+    {"country": "Польша", "code": "PL", "config": ""},
+    {"country": "Швеция", "code": "SE", "config": ""},
+    {"country": "США", "code": "US", "config": ""},
+    {"country": "Япония", "code": "JP", "config": ""},
+    {"country": "Швейцария", "code": "CH", "config": ""},
+    {"country": "Великобритания", "code": "GB", "config": ""}
+  ]
+}
