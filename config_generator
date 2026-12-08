@@ -1,0 +1,22 @@
+import json
+from pathlib import Path
+
+def main():
+    with open("servers.json", encoding="utf-8") as f:
+        data = json.load(f)
+
+    configs = [
+        s["config"].strip()
+        for s in data["servers"]
+        if s.get("config", "").strip().startswith("vless://")
+    ]
+
+    Path("happ_configs.txt").write_text(
+        "\n".join(configs),
+        encoding="utf-8"
+    )
+
+    print(f"Найдено конфигураций: {len(configs)}")
+
+if __name__ == "__main__":
+    main()
