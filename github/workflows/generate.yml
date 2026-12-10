@@ -24,7 +24,14 @@ jobs:
           python-version: "3.12"
 
       - name: Run generator
-      run: python config_generator.py
+           
+        run: python config_generator.py
+
+      - name: Save generated configs
+        uses: actions/upload-artifact@v4
+        with:
+          name: happ-configs
+          path: happ_configs.txt
       - name: Save generated configs
         uses: actions/upload-artifact@v4
         with:
